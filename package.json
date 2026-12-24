@@ -1,0 +1,67 @@
+{
+  "name": "@liustack/modsearch",
+  "version": "5.10.18",
+  "description": "Web search, X (Twitter) search and page reading for models without native web access, exposed as AGH read-only tools backed by the bundled modsearch CLI.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "dist",
+    "vendor",
+    "skills",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "search",
+    "web-fetch",
+    "web-search",
+    "x-search",
+    "agh-plugin",
+    "modsearch"
+  ],
+  "author": "Leon Liu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liustack/modsearch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liustack/modsearch/issues"
+  },
+  "homepage": "https://github.com/liustack/modsearch#readme",
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "ModSearch",
+          "summary": "Keyless web search, X (Twitter) search and page reading as read-only tools.",
+          "description": "Registers modsearch_search, modsearch_read_page and modsearch_doctor over the bundled modsearch CLI. Web search and page fetch run with no signup on keyless engines (Firecrawl, Keenable, You.com and a local HTTP reader); X search needs Grok Build. API keys from Tavily, Exa, Firecrawl or Keenable are optional and read from the shared modsearch config.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "ModSearch 联网检索",
+              "summary": "免配置的网页搜索、X（推特）搜索与网页正文读取，以只读工具形式提供。"
+            },
+            "en": {
+              "displayName": "ModSearch",
+              "summary": "Keyless web search, X (Twitter) search and page reading as read-only tools."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}

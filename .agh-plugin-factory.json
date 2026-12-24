@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "@liustack/modsearch",
+  "version": "5.10.18",
   "canonicalId": "npm:@liustack/modsearch@5.10.18",
+  "originRepo": "liustack/modsearch",
   "sourceDigest": "sha256:71de25f4ba30881b47dfa23606995e763ffbc0dac94b38afb8ce82a6dbd067d1",
-  "candidateDigest": "sha256:c70d917a7a7d3a2c64097b1b557fe3af0924fe696ccb6b73855aecdbdf16a889"
+  "candidateDigest": "sha256:c70d917a7a7d3a2c64097b1b557fe3af0924fe696ccb6b73855aecdbdf16a889",
+  "updatedAt": "2026-12-24T19:59:10.647Z"
 }
